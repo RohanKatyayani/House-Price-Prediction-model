@@ -4,15 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09cd88fe-f678-4962-a98d-75e7f1a0758b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/House-Price-Prediction-model.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/model_basic.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/model_sklearn.py" afterDir="false" />
+    <list default="true" id="09cd88fe-f678-4962-a98d-75e7f1a0758b" name="Changes" comment="Add house price prediction models (basic &amp; scikit-learn)&#10;&#10;- Implemented a basic linear regression model using NumPy&#10;- Added a scikit-learn version for easier training &amp; prediction&#10;- Included visualization of regression line and predictions">
+      <change afterPath="$PROJECT_DIR$/Figure_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -50,6 +45,11 @@
     "git-widget-placeholder": "main"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -66,6 +66,19 @@
       <option name="presentableId" value="Default" />
       <updated>1755790627147</updated>
     </task>
+    <task id="LOCAL-00001" summary="Add house price prediction models (basic &amp; scikit-learn)&#10;&#10;- Implemented a basic linear regression model using NumPy&#10;- Added a scikit-learn version for easier training &amp; prediction&#10;- Included visualization of regression line and predictions">
+      <option name="closed" value="true" />
+      <created>1755806932724</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1755806932724</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Add house price prediction models (basic &amp; scikit-learn)&#10;&#10;- Implemented a basic linear regression model using NumPy&#10;- Added a scikit-learn version for easier training &amp; prediction&#10;- Included visualization of regression line and predictions" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add house price prediction models (basic &amp; scikit-learn)&#10;&#10;- Implemented a basic linear regression model using NumPy&#10;- Added a scikit-learn version for easier training &amp; prediction&#10;- Included visualization of regression line and predictions" />
   </component>
 </project>
